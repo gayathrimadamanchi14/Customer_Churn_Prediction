@@ -1,23 +1,37 @@
-# Customer Churn Prediction
+# Customer Churn Prediction System
 
 ## Project Description
-This project predicts whether a customer is likely to churn using Machine Learning.
+
+This project predicts whether a customer is likely to churn using a Logistic Regression machine learning model. The application is built with Python and Streamlit.
 
 ## Technologies Used
-- Python
-- Pandas
-- Scikit-learn
-- Streamlit
-- Matplotlib
-- Seaborn
+
+* Python
+* Pandas
+* NumPy
+* Scikit-learn
+* Matplotlib
+* Seaborn
+* Streamlit
+* Joblib
 
 ## Machine Learning Algorithm
-- Logistic Regression
+
+* Logistic Regression
 
 ## Features
-- Customer data preprocessing
-- Logistic Regression model
-- Churn prediction
-- Streamlit web application
-- Confusion Matrix
-- ROC Curve
+
+* Data Preprocessing
+* Customer Churn Prediction
+* Logistic Regression Model
+* Confusion Matrix
+* ROC Curve
+* Streamlit Web Application
+
+## Live Demo
+
+https://customerchurnprediction-jhwuuhwja8m9vgmxgsorxk.streamlit.app/
+
+## GitHub Repository
+
+https://github.com/gayathrimadamanchi14/Customer_Churn_Prediction
