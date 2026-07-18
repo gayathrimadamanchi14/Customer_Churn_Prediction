@@ -36,4 +36,5 @@ https://customerchurnprediction-jhwuuhwja8m9vgmxgsorxk.streamlit.app/
 
 https://github.com/gayathrimadamanchi14/Customer_Churn_Prediction
 ## Task 2
-Implemented and tested Task 2 features in the Customer Churn Prediction project.
+## Task 2 Update
+Added a minor README update to create a new commit for the pull request.
